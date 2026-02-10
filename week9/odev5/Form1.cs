@@ -34,6 +34,7 @@ namespace odev5
         private void BtnNesne_Click(object sender, EventArgs e)
         {
             OpenFileDialog ofd = new OpenFileDialog();
+            //
             ofd.Filter = "Resimler|*.jpg;*.png;*.bmp";
             if (ofd.ShowDialog() == DialogResult.OK)
             {
